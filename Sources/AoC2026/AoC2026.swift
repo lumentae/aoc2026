@@ -21,29 +21,7 @@ struct AoC2026: ParsableCommand {
         print("Running day \(day)")
         
         let day: Day = days[day - 1];
-        day.loadInput(input: """
-        57
-        57
-        55
-        57
-        76
-        78
-        57
-        45
-        43
-        78
-        43
-        76
-        43
-        78
-        57
-        45
-        57
-        76
-        43
-        43
-        76
-        """)
+        day.loadInput(input: try String(contentsOfFile: "Inputs/Day\(day.getNumber()).input", encoding: String.Encoding.ascii))
         print("part1: \(day.part1())");
         print("part2: \(day.part2())");
     }
