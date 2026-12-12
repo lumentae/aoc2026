@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:2026}",
+            "name": "Debug AoC2026",
+            "target": "AoC2026",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug AoC2026"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:2026}",
+            "name": "Release AoC2026",
+            "target": "AoC2026",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release AoC2026"
+        }
+    ]
+}
