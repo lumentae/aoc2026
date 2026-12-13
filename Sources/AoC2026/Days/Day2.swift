@@ -22,16 +22,35 @@ class Day2: Day {
     }
 
     override func part1() -> String {
-        var totalDistance: Int = 0;
+        var totalDistance = 0;
 
         for instruction in self.input {
-            let currentLetter: String = pattern[totalDistance % 6]
+            let currentLetter = pattern[totalDistance % 6]
             totalDistance += getDistance(from: currentLetter, to: String(instruction))
         }
         return String(totalDistance)
     }
 
     override func part2() -> String {
-        return "part 2"
+        var occurences: [Character: Int] = [:];
+        let chars = self.input
+        for char in chars {
+            if (occurences[char] == nil) {
+                occurences[char] = 0;
+            }
+
+            occurences[char]! += 1;
+        }
+
+        var output = ""
+        let sorted = occurences.sorted { getDistance(from: pattern[0], to: String($0.key)) > getDistance(from: pattern[0], to: String($1.key)) }
+        for element in sorted {
+            for _ in 0...element.value - 1 {
+                output += String(element.key)
+            }
+        }
+        
+        input = output
+        return part1()
     }
 }
