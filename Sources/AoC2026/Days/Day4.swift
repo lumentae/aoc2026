@@ -50,6 +50,7 @@ class Day4: Day {
     }
 
     override func part2() -> String {
-        return "part 2"
+        input.replace("\n", with: "")
+        return part1()
     }
 }
