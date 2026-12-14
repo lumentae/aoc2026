@@ -21,14 +21,14 @@ class Day3: Day {
         let maxHeight = grid.count
         var count = 0
 
-        for y in 0...maxHeight {
-            for x in 0...maxWidth {
+        for y in 0..<maxHeight {
+            for x in 0..<maxWidth {
                 for size in 1...maxWidth {
                     if (grid[safe: y]?[safe: x] == "#" &&
                         grid[safe: y + size]?[safe: x] == "#" &&
                         grid[safe: y]?[safe: x + size] == "#" &&
                         grid[safe: y + size]?[safe: x + size] == "#") {
-                        print("square at x=\(x), y=\(y), s=\(size)")
+                        //print("square at x=\(x), y=\(y), s=\(size)")
                         count += 1
                     }
                 }

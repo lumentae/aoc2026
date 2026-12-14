@@ -45,7 +45,7 @@ class Day2: Day {
         var output = ""
         let sorted = occurences.sorted { getDistance(from: pattern[0], to: String($0.key)) > getDistance(from: pattern[0], to: String($1.key)) }
         for element in sorted {
-            for _ in 0...element.value - 1 {
+            for _ in 0..<element.value {
                 output += String(element.key)
             }
         }
